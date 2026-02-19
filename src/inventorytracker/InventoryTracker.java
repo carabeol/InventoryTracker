@@ -17,4 +17,7 @@ public class InventoryTracker {
         // TODO code application logic here
     }
     
+    public void checkStockLevel(){
+    }
+    
 }
